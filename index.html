@@ -185,6 +185,12 @@
   @media (max-width:360px){
     .logo>span:last-of-type{display:none}
   }
+
+  /* --- robustesse mobile/tablette --- */
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .two-col>*,.grid-2>*,.grid-3>*,.grid-4>*{min-width:0}
+  .head{flex-wrap:wrap}
+  .card{word-wrap:break-word;overflow-wrap:break-word}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}
 </style></noscript>
