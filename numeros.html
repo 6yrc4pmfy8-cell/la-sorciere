@@ -135,6 +135,12 @@
   .btn-lg svg{width:20px;height:20px}
 
   @media (max-width:430px){ #prixPays{font-size:1.6rem !important} .price{font-size:1.6rem !important} }
+
+  /* --- robustesse mobile/tablette --- */
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .two-col>*,.grid-2>*,.grid-3>*,.grid-4>*{min-width:0}
+  .head{flex-wrap:wrap}
+  .card{word-wrap:break-word;overflow-wrap:break-word}
 </style>
 </head>
 <body>
