@@ -66,7 +66,7 @@
   /* Header */
   header{position:sticky;top:0;z-index:50;background:rgba(7,3,16,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
-  .logo{display:flex;align-items:center;gap:.65rem;font-family:var(--font-display);font-size:1.15rem;letter-spacing:.04em;text-decoration:none;color:var(--text)}
+  .logo{display:flex;align-items:center;gap:.7rem;font-weight:800;letter-spacing:.06em;text-decoration:none;font-family:var(--font-display);font-size:.92rem;text-transform:uppercase;color:var(--text)}
   .logo img{width:36px;height:36px;border-radius:10px;object-fit:cover;border:1px solid var(--line)}
   .nav-links{display:flex;gap:1.4rem;align-items:center}
   .nav-links a{text-decoration:none;color:var(--muted);font-size:.9rem;font-weight:600;transition:color .2s}
@@ -126,13 +126,18 @@
   @media (max-width:360px){
     .logo>span:last-of-type{display:none}
   }
+
+  .btn svg{width:20px;height:20px;flex:0 0 auto}
+  .btn-lg svg{width:20px;height:20px}
+
+  @media (max-width:430px){ #prixPays{font-size:1.6rem !important} .price{font-size:1.6rem !important} }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class='logo' href='/'><span class="mark-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42"><defs><radialGradient id="g2" cx="50%" cy="30%"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#6d28d9"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#g2)" opacity=".3"/><path d="M32 12 L40 38 L32 33 L24 38 Z" fill="#e9b44c"/><circle cx="32" cy="22" r="10" fill="#c4b5fd"/><path d="M22 18 L32 6 L42 18" fill="none" stroke="#e9b44c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="28" cy="21" r="1.5" fill="#070310"/><circle cx="36" cy="21" r="1.5" fill="#070310"/><path d="M28 26 Q32 29 36 26" fill="none" stroke="#070310" stroke-width="1.5" stroke-linecap="round"/></svg></span> <span>La Sorcière</span></a>
+    <a class='logo' href='/'><span class="mark-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42"><defs><radialGradient id="lg1" cx="50%" cy="30%"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#6d28d9"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#lg1)" opacity=".3"/><path d="M32 12 L40 38 L32 33 L24 38 Z" fill="#e9b44c"/><circle cx="32" cy="22" r="10" fill="#c4b5fd"/><path d="M22 18 L32 6 L42 18" fill="none" stroke="#e9b44c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="28" cy="21" r="1.5" fill="#070310"/><circle cx="36" cy="21" r="1.5" fill="#070310"/><path d="M28 26 Q32 29 36 26" fill="none" stroke="#070310" stroke-width="1.5" stroke-linecap="round"/></svg></span> <span>La Sorcière</span></a>
     <nav class="nav-links">
       <a href='/'>Accueil</a>
       <a href='/boost'>Boost</a>
@@ -199,11 +204,9 @@
       </div>
 
       <!-- Type de numéro -->
-      <label style="display:block;font-family:var(--font-display);font-size:.9rem;color:var(--gold);margin-bottom:.6rem">Type de numéro</label>
-      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.7rem;margin-bottom:1.5rem" id="types">
+      <label style="display:block;font-family:var(--font-display);font-size:.9rem;color:var(--gold);margin-bottom:.6rem">Type de numéro (WhatsApp)</label>
+      <div id="types" style="display:grid;grid-template-columns:1fr;gap:.7rem;margin-bottom:1.5rem">
         <label class="opt"><input type="radio" name="type" value="WhatsApp" checked> 💬 WhatsApp</label>
-        <label class="opt"><input type="radio" name="type" value="Telegram"> ✈️ Telegram</label>
-        <label class="opt"><input type="radio" name="type" value="WhatsApp+Telegram"> 💬✈️ Les deux</label>
       </div>
 
       <!-- Bouton commande -->
@@ -245,7 +248,7 @@
 
 <footer>
   <div class="wrap foot">
-    <a class='logo' href='/'><span class="mark-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42"><defs><radialGradient id="g2" cx="50%" cy="30%"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#6d28d9"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#g2)" opacity=".3"/><path d="M32 12 L40 38 L32 33 L24 38 Z" fill="#e9b44c"/><circle cx="32" cy="22" r="10" fill="#c4b5fd"/><path d="M22 18 L32 6 L42 18" fill="none" stroke="#e9b44c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="28" cy="21" r="1.5" fill="#070310"/><circle cx="36" cy="21" r="1.5" fill="#070310"/><path d="M28 26 Q32 29 36 26" fill="none" stroke="#070310" stroke-width="1.5" stroke-linecap="round"/></svg></span> <span>La Sorcière</span></a>
+    <a class='logo' href='/'><span class="mark-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42"><defs><radialGradient id="lg2" cx="50%" cy="30%"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#6d28d9"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#lg2)" opacity=".3"/><path d="M32 12 L40 38 L32 33 L24 38 Z" fill="#e9b44c"/><circle cx="32" cy="22" r="10" fill="#c4b5fd"/><path d="M22 18 L32 6 L42 18" fill="none" stroke="#e9b44c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="28" cy="21" r="1.5" fill="#070310"/><circle cx="36" cy="21" r="1.5" fill="#070310"/><path d="M28 26 Q32 29 36 26" fill="none" stroke="#070310" stroke-width="1.5" stroke-linecap="round"/></svg></span> <span>La Sorcière</span></a>
     <span style="color:var(--muted);font-size:.85rem">Numéros WhatsApp &amp; Telegram étrangers — prêts à l'emploi</span>
   </div>
 </footer>
